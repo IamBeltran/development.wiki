@@ -2,7 +2,7 @@
 
 ## GIT Cheatsheet
 
-## Alias
+### Alias
 
 ```bash
 # ALIAS
